@@ -18,10 +18,10 @@ I'm **interstellarmt**.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#458](https://github.com/antvis/GPT-Vis/pull/458#issuecomment-7274566196) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-2. 🎉 Merged PR [#469](https://github.com/antvis/GPT-Vis/pull/469) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-3. 💪 Opened PR [#469](https://github.com/antvis/GPT-Vis/pull/469) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-4. 🚀 Published release [1.4.1](https://github.com/antvis/GPT-Vis/releases/tag/1.4.1) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-5. 🎉 Merged PR [#468](https://github.com/antvis/GPT-Vis/pull/468) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+1. ℹ️ Labeled PR [#3935](https://github.com/antvis/G2Plot/pull/3935) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+2. 🗣 Commented on [#3935](https://github.com/antvis/G2Plot/pull/3935#issuecomment-7277123062) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+3. 🗣 Commented on [#458](https://github.com/antvis/GPT-Vis/pull/458#issuecomment-7274566196) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+4. 🎉 Merged PR [#469](https://github.com/antvis/GPT-Vis/pull/469) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+5. 💪 Opened PR [#469](https://github.com/antvis/GPT-Vis/pull/469) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
 <!--END_SECTION:activity-->
 

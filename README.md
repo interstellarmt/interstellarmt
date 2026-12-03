@@ -18,10 +18,10 @@ I'm **interstellarmt**.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#7299](https://github.com/antvis/G2/issues/7299) in [antvis/G2](https://github.com/antvis/G2)
-2. 🔒 Closed issue [#7300](https://github.com/antvis/G2/issues/7300) in [antvis/G2](https://github.com/antvis/G2)
-3. ℹ️ Labeled PR [#471](https://github.com/antvis/GPT-Vis/pull/471) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-4. ℹ️ Unlabeled PR [#471](https://github.com/antvis/GPT-Vis/pull/471) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-5. 💪 Opened PR [#471](https://github.com/antvis/GPT-Vis/pull/471) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+1. 🗣 Commented on [#471](https://github.com/antvis/GPT-Vis/pull/471#issuecomment-7366148295) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+2. 🗣 Commented on [#8593](https://github.com/antvis/G2/pull/8593#issuecomment-7366131323) in [antvis/G2](https://github.com/antvis/G2)
+3. 🗣 Commented on [#8003](https://github.com/antvis/G2/issues/8003#issuecomment-7366028048) in [antvis/G2](https://github.com/antvis/G2)
+4. 💪 Opened PR [#472](https://github.com/antvis/GPT-Vis/pull/472) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+5. 🔒 Closed issue [#7299](https://github.com/antvis/G2/issues/7299) in [antvis/G2](https://github.com/antvis/G2)
 <!--END_SECTION:activity-->
 

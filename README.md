@@ -18,8 +18,8 @@ I'm **interstellarmt**.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#472](https://github.com/antvis/GPT-Vis/pull/472) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-2. 🗣 Commented on [#471](https://github.com/antvis/GPT-Vis/pull/471#issuecomment-7366148295) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+1. 🎉 Merged PR [#471](https://github.com/antvis/GPT-Vis/pull/471) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+2. 🎉 Merged PR [#472](https://github.com/antvis/GPT-Vis/pull/472) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
 3. 🗣 Commented on [#8593](https://github.com/antvis/G2/pull/8593#issuecomment-7366131323) in [antvis/G2](https://github.com/antvis/G2)
 4. 🗣 Commented on [#8003](https://github.com/antvis/G2/issues/8003#issuecomment-7366028048) in [antvis/G2](https://github.com/antvis/G2)
 5. 💪 Opened PR [#472](https://github.com/antvis/GPT-Vis/pull/472) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)

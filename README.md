@@ -18,10 +18,10 @@ I'm **interstellarmt**.
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3937](https://github.com/antvis/G2Plot/pull/3937#issuecomment-7404520471) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-2. 🗣 Commented on [#3905](https://github.com/antvis/G2Plot/pull/3905#issuecomment-7404496970) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-3. 🎉 Merged PR [#148](https://github.com/antvis/Sive/pull/148) in [antvis/Sive](https://github.com/antvis/Sive)
-4. 🗣 Commented on [#3945](https://github.com/antvis/G2Plot/pull/3945#issuecomment-7377757905) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-5. 💪 Opened PR [#148](https://github.com/antvis/Sive/pull/148) in [antvis/Sive](https://github.com/antvis/Sive)
+1. 🎉 Merged PR [#151](https://github.com/antvis/Sive/pull/151) in [antvis/Sive](https://github.com/antvis/Sive)
+2. 💪 Opened PR [#152](https://github.com/antvis/Sive/pull/152) in [antvis/Sive](https://github.com/antvis/Sive)
+3. 💪 Opened PR [#151](https://github.com/antvis/Sive/pull/151) in [antvis/Sive](https://github.com/antvis/Sive)
+4. 🗣 Commented on [#3937](https://github.com/antvis/G2Plot/pull/3937#issuecomment-7404520471) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+5. 🗣 Commented on [#3905](https://github.com/antvis/G2Plot/pull/3905#issuecomment-7404496970) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
 <!--END_SECTION:activity-->
 

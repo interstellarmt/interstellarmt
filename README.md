@@ -45,9 +45,9 @@ I work on <a href="https://github.com/antvis">AntV</a> and study what makes a ch
 ## Activity log
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3940](https://github.com/antvis/G2Plot/pull/3940#issuecomment-7511237108) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-2. 🎉 Merged PR [#157](https://github.com/antvis/Sive/pull/157) in [antvis/Sive](https://github.com/antvis/Sive)
-3. 💪 Opened PR [#157](https://github.com/antvis/Sive/pull/157) in [antvis/Sive](https://github.com/antvis/Sive)
-4. 🎉 Merged PR [#152](https://github.com/antvis/Sive/pull/152) in [antvis/Sive](https://github.com/antvis/Sive)
-5. 🎉 Merged PR [#151](https://github.com/antvis/Sive/pull/151) in [antvis/Sive](https://github.com/antvis/Sive)
+1. 🗣 Commented on [#3905](https://github.com/antvis/G2Plot/pull/3905#issuecomment-7513145480) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+2. 🗣 Commented on [#3901](https://github.com/antvis/G2Plot/pull/3901#issuecomment-7513062819) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+3. 🗣 Commented on [#3940](https://github.com/antvis/G2Plot/pull/3940#issuecomment-7511237108) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+4. 🎉 Merged PR [#157](https://github.com/antvis/Sive/pull/157) in [antvis/Sive](https://github.com/antvis/Sive)
+5. 💪 Opened PR [#157](https://github.com/antvis/Sive/pull/157) in [antvis/Sive](https://github.com/antvis/Sive)
 <!--END_SECTION:activity-->

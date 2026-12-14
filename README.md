@@ -45,9 +45,9 @@ I work on <a href="https://github.com/antvis">AntV</a> and study what makes a ch
 ## Activity log
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3941](https://github.com/antvis/G2Plot/pull/3941#issuecomment-7690350468) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-2. 🗣 Commented on [#3944](https://github.com/antvis/G2Plot/pull/3944#issuecomment-7690140235) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-3. 🗣 Commented on [#3948](https://github.com/antvis/G2Plot/pull/3948#issuecomment-7687030002) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-4. 🗣 Commented on [#3903](https://github.com/antvis/G2Plot/pull/3903#issuecomment-7687004855) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
-5. 🗣 Commented on [#3943](https://github.com/antvis/G2Plot/pull/3943#issuecomment-7686991124) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+1. 🗣 Commented on [#3946](https://github.com/antvis/G2Plot/pull/3946#issuecomment-7690481134) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+2. 🗣 Commented on [#3942](https://github.com/antvis/G2Plot/pull/3942#issuecomment-7690384483) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+3. 🗣 Commented on [#3941](https://github.com/antvis/G2Plot/pull/3941#issuecomment-7690350468) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+4. 🗣 Commented on [#3944](https://github.com/antvis/G2Plot/pull/3944#issuecomment-7690140235) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
+5. 🗣 Commented on [#3948](https://github.com/antvis/G2Plot/pull/3948#issuecomment-7687030002) in [antvis/G2Plot](https://github.com/antvis/G2Plot)
 <!--END_SECTION:activity-->

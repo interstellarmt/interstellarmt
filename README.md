@@ -45,9 +45,9 @@ I work on <a href="https://github.com/antvis">AntV</a> and study what makes a ch
 ## Activity log
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#500](https://github.com/antvis/GPT-Vis/pull/500) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-2. ❗ Opened issue [#521](https://github.com/antvis/GPT-Vis/issues/521) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-3. 🎉 Merged PR [#495](https://github.com/antvis/GPT-Vis/pull/495) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-4. 🗣 Commented on [#495](https://github.com/antvis/GPT-Vis/pull/495#issuecomment-7944506835) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
-5. 🗣 Commented on [#517](https://github.com/antvis/GPT-Vis/pull/517#issuecomment-7943890768) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+1. 💪 Opened PR [#526](https://github.com/antvis/GPT-Vis/pull/526) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+2. 💪 Opened PR [#524](https://github.com/antvis/GPT-Vis/pull/524) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+3. 💪 Opened PR [#525](https://github.com/antvis/GPT-Vis/pull/525) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+4. 🎉 Merged PR [#500](https://github.com/antvis/GPT-Vis/pull/500) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
+5. ❗ Opened issue [#521](https://github.com/antvis/GPT-Vis/issues/521) in [antvis/GPT-Vis](https://github.com/antvis/GPT-Vis)
 <!--END_SECTION:activity-->
